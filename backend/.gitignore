@@ -1,0 +1,26 @@
+# Python virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Pytest and testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment files
+.env
+.env*.local
+
+# IDE configurations
+.vscode/
+.idea/
+
+# OS-generated files
+.DS_Store
